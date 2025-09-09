@@ -1,0 +1,6 @@
+@AZ_AI_Vision_DetectObjects_HostAddress = http://localhost:5106
+
+GET {{AZ_AI_Vision_DetectObjects_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
